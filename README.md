@@ -1,5 +1,7 @@
 # Emberfall — Lantern Duel
 
+
+
 An original, lantern-lit card battler that runs **fully offline** in a desktop browser.
 You are the Lantern Keeper; across the lane sits the Night Warden. Spend lanterns ◆ to
 summon spirits and cast spells, answer his Guards, and bring him from 30 life to zero
@@ -38,3 +40,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # Node 22.18+
 ## License
 
 MIT — see [LICENSE](LICENSE).
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/xinwu0314-lab/emberfall-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/xinwu0314-lab/emberfall-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
