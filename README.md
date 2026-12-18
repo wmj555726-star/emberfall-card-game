@@ -40,6 +40,6 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts   # Node 22.18+
 ## License
 
 MIT — see [LICENSE](LICENSE).
-[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000/wmj555726-star/emberfall-card-game.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 [![make.fun rank](https://make.fun/badge/best-card-game-20261218-0000/wmj555726-star/emberfall-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 [![make.fun reward](https://make.fun/badge/best-card-game-20261218-0000/wmj555726-star/emberfall-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
